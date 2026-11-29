@@ -1,0 +1,527 @@
+[ Music ]
+>> Good morning, everybody.
+I have a podium here that's not quite made for computers
+and not quite made for people.
+Hi. What a great pleasure and personal satisfaction it is
+to be here in front of a giant room filled
+with interaction designers.
+Thank you very much, Robert Reimann and Dave Maloof,
+Dan Sapper, the whole IXDA board, the Savannah College
+of Art and Design, and all of the volunteers
+for making this event possible.
+And thank you very much for inviting me
+and giving me the opportunity to speak here to you.
+So, the first thing I want to say to you is congratulations.
+We are interaction designers.
+We are not prototypers and testers.
+We're not programmers.
+And we're not eyeball-tracking wonks.
+As much as I love eyeball-tracking wonks.
+We are interaction designers.
+And we are here because we know, we know deep in the fiber
+of our souls that well-thought-out
+and well-designed products always beat hastily slapped
+together products in the marketplace.
+We know that best-to-market always trumps first-to-market.
+And you can see this.
+Here's a classic example.
+I'm one of the 11 people who purchased an Arco's jukebox
+that was sold a year before the iPod ever came to market.
+This is a rechargeable battery, self-contained, portable,
+hard disk-based, 6 gigabyte MP3 player.
+As innovative as a high-tech product can get,
+it was an abject market failure.
+And I can tell you it wasn't, I can tell you why,
+because it was impossible to use.
+It frustrated the heck out of me.
+I also have the Creative Labs version of this,
+identical feature set.
+A year later, Apple came out with the iPod,
+a rechargeable battery, portable,
+6 gigabyte hard disk-based MP3 player that was
+such an incredible success that it created a dynasty.
+A classic example of how best-to-market trumps first-to-market.
+And you can see this in the Palm Pilot over the Apple Newton.
+And you can see this, how Google came in
+and completely dominated the marketplace, that was pretty much sewn up.
+Everybody, the pundits at the time said the internet search market was a
+sign-sealed and delivered marketplace and nobody,
+there was no room for any new players when Google came in.
+Even Sergey Brin, the founder of Google said, and I quote,
+"We knew that Google was going to get better every single day.
+So the later you tried it, the better it was for us.
+So we were never in a big hurry to get you to use it today.
+Tomorrow would be better."
+And with an attitude like that, all he did was create the largest,
+most successful, fastest growing, highest market cap company
+on the face of planet Earth.
+And best-to-market consistently brings
+to us a passionate customer loyalty, which is something
+that sustains a company long after the first flush
+of the initial adopters get excited
+about buying the latest high technology, quote unquote, innovative products.
+And you can see this in historically how one, two,
+three kicked the visit calcs butt around the marketplace.
+And things like Amazon.com, a lot of people think they were the first book seller.
+They were not the first book seller.
+They were the best book seller.
+I bought a lot of books online from Virtual Mo's and Powell's online,
+long before Amazon came into existence.
+And Java beat C++ and Nike beat Converse.
+It's, best-to-market is a well-known thing.
+Why then is it that first-to-market always seems to be more important than best-to-market
+in the minds of business people?
+Why is it that we constantly hear this familiar litany of innovate
+and race to ship the product?
+I think that the one thing that we don't need to do
+in our industry is emphasize innovation.
+I think that it's hard to keep innovation out of what we do.
+There's such an abundance of innovation in a high technology.
+Innovation, to me, means new invention.
+But it has come to take on a different meaning, I think, in the industry, which is,
+it kind of translates in the minds of most business people to success.
+This product was innovative.
+It was dramatically innovative.
+And it is a failure.
+And it has always been a failure.
+What creates success isn't raw innovation, but it's considered design.
+And considered design needs somebody to fight for it.
+Businesspersons have come to accept the need for design.
+They understand that it contributes something of value to their organizations.
+And we all have jobs.
+There's your proof.
+But they're failing to integrate it successfully
+into the high-tech product creation process.
+Namely, the best most of us get to do is to toss our hand grenades of good ideas
+into the cubicles of the builders.
+Most people, if not -- well, many, if not most people,
+believe that good design simply isn't possible from scratch.
+That the only way you can get to good design is by, quote, unquote,
+"racing to ship an innovative product and then iterating once it's in the marketplace,"
+which is a hellishly expensive way to run a business and not very effective.
+Business people concentrate on first to market rather than best to market
+for the simple reason that they don't know how to do best.
+That's where we come in.
+We need to show them how.
+The reason why is that contemporary management skills are industrial age skills.
+What passes for business management today is --
+are the tools and skills for managing industrial organizations.
+But best to market, particularly in high-tech, comes about only through craftsmanship.
+And craftsmanship is all about quality.
+The goal of craftsmanship is to get it right, not to get it fast.
+The ultimate measurement of craft is not speed, but quality.
+How good is it?
+It's a pure measurement and a delightful measurement.
+Craftsmen, craftspeople, do it over and over until they get it correct.
+And in their training, in their apprenticeship, they build things over and over,
+learning how to do things correctly so that they can bring their enormous expertise
+to create successful products.
+And thus, the training of craftsmen is a long, drawn-out and personal process.
+The craftsmanship is a pre-industrial thing.
+It came to its fruition before there were factories
+and before we had a petroleum-based economy.
+Craft was affordable only by the very rich.
+Only royalty or successful burghers could afford to hire a craftsman who could spend
+that much time and effort to make great things.
+Along came the industrial revolution, and we came to the industrial trade-off.
+This is the era of economies of scale, and the economies of scale were passed on to the consumer.
+Industrial products were lower quality, but they were more affordable.
+And this is a very reasonable exchange, a very reasonable trade-off.
+The idea being that while we can't all have a Chippendale, we can all have a sofa.
+The dictum of one size fits all was okay because one size was adequate for all.
+But in an industrial economy, there's little room for craftsmanship.
+And craftsmanship lost its role as its honored place in the spectrum of activity.
+Now, here we are in the digital age, and software is not an industrial medium.
+It doesn't have the economies of scale, of industry.
+There's no costs of goods sold.
+There's an unlimited supply of bits.
+There's no cost of manufacturing labor.
+We're not transforming atoms into something else.
+And what's more, it can't be served by semi-skilled labor the way the factories could be populated
+with semi-skilled labor.
+And programming is not an industrial activity.
+Programming is a unique activity that has a lot in common with pre-industrial craft,
+and yet it has a lot of unique characteristics that I call post-industrial craft.
+Like pre-industrial craft, programs are made one at a time, and each piece is different.
+It's not scalable, and it's not formulaic.
+You know, offshoring doesn't work in a pre-industrial craft.
+You can't just drive your cost down in order to get a better quality.
+And there's no magic bullet in pre-industrial craft.
+There's no such thing as saying we're all going agile, and everything will come up roses.
+And it is immensely complicated and nuanced, and it takes years of study.
+Pre-industrial craft was also characterized by not having a lot of innovation.
+It was a very slow evolution of tools, and in that it's different from post-industrial craft.
+Post-industrial craft is similar but different.
+This is the Eurofighter.
+It has about 90,000 different parts.
+It's a pretty sophisticated example of the industrial art.
+Compared to most software, it has fewer parts, and fewer of them are moving.
+And many of them are the same as others, whereas in software, no two parts are the same.
+Unlike an industrial artifact like this jet, post-industrial craft software has massive
+interaction between the parts, and it's abstracted notions presented in an abstract notation.
+It's patterns of thought inside the heads of people whose language we don't speak.
+What's more, it's in a perfectly brittle environment.
+All it takes is one instruction to go bad, and the entire edifice comes crashing down.
+Software is invisible, and intangible, and inscrutable, as are the people who build it.
+But programmers, more than anything else, are craftsmen.
+Peter Drucker, the great management sage, uses the phrase "knowledge workers,"
+and I think that's very apt.
+Characteristically, knowledge workers are quite unlike industrial age factory workers,
+in that they're self-directed, they know what needs to be done better than their managers do,
+they respect competence, not authority, you can't tell a programmer what to do,
+you can only coerce him or her into doing it.
+You know that.
+Their job satisfaction comes solely from the quality of their work,
+and not from the performance of their employer.
+So, any high-tech organization that comes to a crashing end,
+the technical staff just polishes up their resumes and takes another job of equal quality.
+And unlike pre-industrial craftsmen, post-industrial craftsmen are those knowledge workers,
+and they're typically smarter and more highly educated and trained,
+even in the upper levels of the management of the organization in which they work.
+This, as you might imagine, creates a bit of a conflict, because managing is industrial.
+Everything that we know about managing is based on the concept of command and control,
+the way all management is tracked quantitatively is through cost accounting,
+and cost accounting is based on the idea that you purchase raw materials,
+you purchase labor to transform those raw materials into something of higher value,
+and you build a factory that creates many instances of those,
+and you sell them, offering the economy of scale, and that's how you make your profit.
+That simply doesn't exist in the world of software.
+And the well-tempered business executive of the industrial age achieved cost reduction
+through efficiency, well, there's very little notion of efficiency in a craft world
+when your goal is high quality rather than mass production.
+Industrial manufacturing was also very hierarchical, and it was based on the idea
+of delegating responsibilities to technical specialties.
+Implicit in that is the understanding that technical specialties were of minor importance
+to the strategic goals of the organization.
+Building software is not a technical specialty of minor importance
+to the strategic goals of the organization.
+It is the organization's strategy, so it's one
+of the reasons why it's no longer appropriate.
+The whole nature of post-industrial products, of software products, is different.
+In the industrial age, we had that dictum of form follows function.
+I think in the world of software-enabled products, that no longer holds true.
+Or as I like to say, in the industrial age, behavior was a byproduct of functionality.
+And in the post-industrial age, functionality is a byproduct of behavior.
+Paul Glenn, in his insightful book, "Leading Geeks," talks at length about the difference
+between industrial management and post-industrial programmers
+and their mindsets the way they think.
+And he says that programmers simply can't be managed, but only facilitated.
+Okay? We'll accept that.
+But what's interesting about it is that traditional industrial age management is based
+on hierarchy and authority and span of control, and it doesn't admit to facilitation.
+And Paul Glenn, who's very much a geek, goes on to point out how this is very emasculating
+to industrial age management, this whole idea of facilitation.
+But he doesn't connect the lines, but he does talk at length
+about how geeks approach their job as a problem in solution situation.
+So they're constantly breaking down the job of software engineering
+into problems that can be solved.
+But facilitation is fundamentally not a problem to be solved.
+It's like, it's a question like, you know, how do I get along with my spouse?
+Well, that's not a problem to be solved, but it's a process to undergo.
+And the same is true of building software.
+So you can see how not only are industrial age managers struggling with the idea
+of facilitation of knowledge workers, but the knowledge workers themselves are struggling
+with the concept of facilitation.
+So you can clearly see it's a clash of two very different cultures.
+Where we have this post-industrial medium and -- which one are you?
+Where we have this post-industrial medium versus this industrial age management.
+And when you have a clash of cultures, what you find is it gives rise to zero-sum tactics.
+It gives rise to internecine fighting for apparently scarce resources.
+I'll tell you, one thing that is not scarce out there is time and money.
+And the one thing that we are all confronted with on a daily basis is the tremendous scarcity
+of time and money.
+There are venture capitalists who have billions of dollars and they're desperate
+to invest it effectively.
+It's just the apportioning and it's this kind of apparent scarcity.
+And the problem is -- and this has been proven historically over and over again --
+is that when you push on any culture, when you put them under unreasonable pressure,
+what happens is you get this kind of wasteful fighting and this culture of panic.
+And it promotes this idea of we have to race to market because there's a scarcity of time.
+And yet, there is none.
+I mean, Google took plenty of time and came into a mature marketplace.
+The iPhone -- I mean, the iPod took plenty of time and came into a mature marketplace.
+I think of it analogically as the South American dirt farmer who sets fire to a couple hundred acres
+of old-growth hardwood forest to make a clearing in the woods
+where he can plant his root crop that grows for a couple of seasons and then exhaust the soil.
+And then he burns out another couple hundred acres for the next few seasons.
+It is this culture of wastefulness that I see in the high-tech industry
+where organizations will bring a product to marketplace and if they happen to be lucky
+and successful then they'll spend the rest of their careers nursing that product along.
+And if it's a failure, they just say, "Well, there was no market for that."
+And move along to the next green field because there are so many green fields
+in the world of high technology.
+But we're a very unreflective profession and we're loathe to say the failure was caused
+by what we did as opposed to the fact that, well, there's just no market for things
+like easy-to-use word processing or something like that.
+I've heard it said.
+And along with this slash and burn culture comes this quest for innovation.
+It's the futile seeking for the magic bullet that's going to make people love our product.
+And innovation simply does not get it for you.
+So the question, of course, is why can't business people work with post-industrial craftsmen?
+Well, it's because management science simply lacks appropriate post-industrial tools.
+I mean, we have those really good cost accounting tools for managing factories
+and so the first impulse of the high-tech business executive is let's see
+if we can reduce the cost of programming because they see programmers as assembly line workers
+and reducing the cost of your assembly line workers translates into some kind of economy
+of scale that you can pass on to your end users, but reducing the cost of your programming,
+there are no economies of scale in software.
+You can't reduce the cost of your end product.
+All you're reducing is the quality of your end product, which reduces its desirability.
+Again, in the industrial age, people are willing to get less
+because they can pay less and get more.
+There are simply no good management tools for software construction.
+Software construction is the patterning of thoughts inside the minds of people
+who don't think at all like business managers and it's hard to see and to manage.
+And there are no appropriate tools for accounting for the creation of software.
+There's no way to track any given feature or functionality or behavior to the amount
+of money that's coming in from your organization.
+You hear all this talk about ROI, to which I say to any business manager who challenges me
+on ROI is to say, "Fine, I'm happy to do an ROI calculation
+if you tell me how you do an ROI calculation on software."
+We know that we're going to spend a million dollars building software this year
+and we know we're going to get 10 million dollars in.
+Good. Now, how do you break that down somewhat more granularly
+so that it's as an effective management tool and I've gotten no useful answers from anybody.
+And of course, there's no good tools for directing or facilitating programmers
+from the management side so managers have a tendency to just find kind of a go
+between a product manager or a vice president who is a, who can speak business and yet who can hang
+with the programming guys and delegates to them, not being cognizant of the fact
+that they've just delegated the strategic part of their business
+to somebody whose goals are probably not the same as theirs.
+So, here we have this image of a completely isolated out of touch management organization
+and this knowledge worker constituency of technical builders who are kind of wandering aimlessly
+around trying hard to achieve goals that may or may not be relevant to the strategic aims
+of the business whereupon I say, "It's time for us to fix this problem and we need
+to create an insurgency, a bottom-up battle to fix this problem because I don't see the solution
+coming from the community of programmers and I don't see the solution coming
+from the community of business managers."
+Both of these constituencies need our leadership.
+We need to take the role to step in here and stop asking for resources and stop asking
+for permission and instead show them how to create a success.
+We need to think of interaction designers not as people who give advice
+but as an insurgent cadre of revolution.
+Okay, why interaction designers?
+Well, because programmers don't respect authority which is what business executives bring
+to the party.
+What they respect is competence and we are competent.
+We are just as rigorous as programmers and we understand the technical side of things
+as well as the programmers do and we understand the business side as well
+as the business people do.
+We think clearly, we provide actionable research, we provide written blueprints
+as something that is a wonderful boon to programmers who haven't seen that kind of thing
+and we are the ones who can facilitate software engineering and construction, the craft of them.
+We are the people who can bring programmers to a state
+where they can practice the joy of craft.
+They are craftsmen and they do take joy in their work
+and what they find is that they are constantly being jerked back and forth by a system
+that doesn't understand that it's craft and not industry.
+They can experience the joy of doing it over and over until it's correct
+and then they can enjoy the joy of not having to backtrack and rethink and redo
+when it comes time to swiftly and efficiently build something.
+So, to assume the facilitation role, we need three things.
+We need a plan and we need visibility and we need confidence.
+The plan is what we produce from our fundamental work that we do on a daily basis,
+a detailed written plan based on documented research, based on believable user personas.
+This is the rigor that we bring to the process.
+When programmers come to us and say why did you make this decision,
+we need to be able to trace every single design decision we've made back to some original research
+so we can say this is why, not I think this would be good or maybe this would be nice
+or I've seen it on some other product but instead take it back to some kind
+of rigorous objective thinking which is what those programmers will respect.
+The thing about the plan is it provides visibility because it shows an image to the programmer
+and to the business person of what done is.
+It gives them, the only way to track the progress of a construction project is
+to have a detailed plan that shows what it's going to look like when it's done
+so you can mark your progress against it and a list of features
+and a deadline simply don't do that.
+You can't take a list of features and call it a product description.
+It's like saying I can take an arm and a leg and a heart and a brain and create life.
+You can't do that.
+It's a whole unified thing.
+It's a description of behavior and with a complete and rigorous description of behavior,
+it's in a narrative form based on personas going through real life scenarios,
+achieving their goals and it's something that can be understood
+and committed to by the programmers.
+They understand narrative and they can see your believable personas and say I get it,
+I buy it, I want to do this.
+And the business people can read that same narrative and they will also have buy in
+and buy in will give everybody visibility.
+And the third thing you get is confidence and confidence comes
+from the experience of having done it before.
+We need to help programmers with this part of their job because this part
+of their job today is hopelessly confused and confounded.
+So Frederick Brooks, the great sage of building high tech systems wrote in his book
+"The Mythical Man-Month" over 30 years ago a chapter called "Plan to Throw One Away."
+And this has become very well known in the community of programmers.
+And I think that it's a really important concept.
+And in many ways, plan to throw one away has come to be interpreted
+in the programming community as expect to throw one away, meaning that, well,
+we're going to screw up here at some point, we're going to have to chuck out our work
+and isn't that too bad, then we're going to have to restart,
+but the second attempt will be better.
+What I would like to do is recast that in Frederick Brooks' original idea is
+that you should plan to throw one away.
+The emphasis on plan, which means you should say to yourself before you go
+into this exercise, what answers, what questions would I like answers to
+in the technical sphere, not in interaction design,
+but in the actual construction of software?
+What engineering questions do I need answered?
+And what strategies can I use for creating an engineering process
+that will bring me those answers in the most efficient way
+so that I don't have to write the product once and throw it away.
+Instead, I can write little snippets of disposable code
+that will give me the same answers and throw a much smaller piece of effort away.
+This, by the way, is a well-known process in the world of craft where you test your work
+on disposable pieces of material.
+And so I see this as very much bringing these, those kind
+of pre-industrial craft techniques to our post-industrial technology.
+So today, this is the, this is the, unfortunately, this is what it looks like in far
+too many organizations where there's this kind of fuzzy cloud of requirements,
+which is marketing and upper management and sales and pretty much anybody
+who has any juice at headquarters.
+And then, and then this kind of ad hoc list of requirements along with a deadline is handed
+to the programming staff and they're told to do it and they do it.
+Okay, we're leaving that behind and we're coming to this emergent phase of product creation
+where there's, you still have that sort of amorphous cloud of requirements
+and now interaction designers are trying to ask and answer the question.
+What are we going to build?
+And when they come up with an answer, they hand that off to the programming community
+and the programming community implements it.
+They do it all.
+They figure out how it's going to be built and then they do it and they do it all
+at the same time with great confusion, an enormous amount of waste and it forces them
+into a kind of a zero-sum world where they tend to do a lot of ignoring
+of the interaction design side.
+I know you're familiar with that where you can throw your pearls before the swine
+of deadline constrained programmers and there's simply not much they're going to do about it.
+Where we want to go is to a three-phase construction.
+The reason why programmers are fighting so much over scarce resources is
+because they're, the activity of design engineering is conflated with the activity
+of production engineering.
+Now, bear with me.
+These are my terms and welcome to the terminology hell of the software world.
+It's, people say engineers build bridges, but engineers don't build bridges.
+Engineers design bridges.
+They draw pictures of them.
+They do mathematical calculations about them and they create computer models of bridges
+and iron workers build bridges, okay?
+And the same thing is true in the world of software.
+The difference is that in that industrial activity of bridge building,
+the medium of design is paper and math and the medium of bridge building is iron and steel.
+In the world of software, the medium of engineering is programming code
+and the medium of production engineering is programming code and this confuses a lot
+of people, but there are different kinds of code.
+There's code that is short and pointed and gets you answers to what will our performance be
+and how difficult it will be to use this facility and then there's the code that has globalization
+and error checking and print support and security and takes weeks and weeks and months
+and months to build and a very different mindset on the side of the programmers.
+The design engineering phase is a design phase and as such, it's iterative,
+the same way interaction design is.
+Both the interaction design and the design engineering phases have as their goals correctness.
+The way you achieve correctness is through iteration.
+You work lightly, you have a small footprint, you do it over and over again as rapidly
+as possible until you come up with the best answer.
+Once you have the answer, then you turn it over to production engineering
+and production engineering now does not have as their goal correctness
+because that has been established.
+Their goal instead now is production efficiency and the one thing
+that kills efficiency is backtracking.
+So you've done all your iteration in the early part, in the engineering part working
+with your paper prototypes and your snippets of code.
+And now all of these are craft, okay, it's just a different kind of craft.
+One is crafting to determine correctness and the final one is crafting
+to put things together in the most effective way, this is skilled execution.
+Now, you might notice something amusing here,
+which is the design engineering looks a lot like agile methods because it's
+about treading lightly, iterating rapidly.
+And agile methods as interaction design are troubled and problematic.
+Agile methods as production are troubled and problematic.
+But for design engineering, for determining how something should be built,
+they're excellent, they're engineering techniques.
+Now, you'll also see that production engineering happens
+to follow these classic engineering methods like the rational unified process,
+where you want to have everything set out on paper what you're going
+to do before you go ahead and do it.
+The place where agile runs into trouble is when it's applied to the production side
+and the place where the rational process comes into trouble is
+when it's applied to the engineering side.
+So, how do we do this, how do we create this insurgency, this bottom-up battle?
+Well, the key to it is to start small.
+Pick a project within your organization that's easy to define, small in scope and something
+that you can describe in significant detail before you begin work.
+So, the boundaries of the project are well-known.
+A support website or an auxiliary program or tool,
+something that is not a bet-the-company strategy, something where you can carve
+out a little space to work without people constantly coming in
+and pulling the rug out from underneath you.
+Then you need to work with the programming community and this is your opportunity
+to make a deal with them, to tell them that you will fight for design engineering
+if they will follow your design.
+Programmers want nothing more than to build software the way I described
+where you do design engineering, where you determine what by rapid iteration.
+I'm sorry, where you determine how by rapid iteration and then actually doing the production
+without doing any iteration at all.
+And what you can do is you can say to them, I will go to management and fight
+to get you the resources for you to determine how much it will actually cost
+and how technically you're going to accomplish these problems if, when you build it,
+you build it with the behavior that I specified.
+This is the kind of deal that I believe the overwhelming majority of programmers
+in the world have been waiting for somebody to make with them and I'm fairly convinced
+at this stage that management isn't going to do it and that's our role and I think they're going
+to like that bargain because what you're doing is you're giving them what they want,
+the ability to be great craftsmen.
+Above all, you need to document your success.
+Failure is an orphan but success has many fathers and so
+when you create a small discernible success, what you'll find is marketing steps in and says,
+yeah, that's because of what we did and sales steps in and that's because of what we did.
+So it's imperative that what you do is you describe the status quo ante
+so that you can show how your process brought you to a success.
+It doesn't matter if it's a small success as long as it's measurable and demonstrable
+and what you'll find is management will start coming to you and saying, hey,
+remember what you did on that little project?
+You think you could do it on this one?
+That's how we make the insurgency work.
+Now, managers of course will say, well, how much does this cost?
+This boggles my mind.
+I know that this is a question that gets asked a lot but it just seems absurd to me
+that somebody might think that rushing a bad product to marketplace will somehow be less
+expensive in the long run than doing considered design in Russia
+and slowly bringing a quality product to marketplace and yet it's always asked.
+And, you know, to which I say, well, how much did it cost to build this,
+to design and build this versus how much did it cost to design and build the iPod?
+I doubt that there was a significant difference.
+The thing is, is that putting more money into design and design engineering,
+in fact, would mean a greater investment of time and money up front but in terms--
+but all of that will come back to you in savings during the production engineering phase.
+So I think that from conception to release, I think you'll find
+that there's not a significant time delay even though there's a different allocation
+of resources and I think in the long term, what you end up with is a successful product
+that you can build on for the long term like, oh, say the iPod instead of the Arco's Jukebox
+and in Peter Drucker's delightful phrase, you don't find yourself with a commitment
+to an ill-conceived strategy.
+And of course, the most expensive thing in business is opportunity cost.
+Opportunity cost is the cost of what you didn't do while you were busy doing whatever it was
+you did do which means that it's doubly, trebly expensive to raise some quote,
+unquote innovative bad product to market rather than spending time
+on considered design bringing a good product to market.
+Or as I like to say, there is no constituency of customers out there eagerly awaiting you
+to early ship your bad product.
+So, what I'm asking for is an insurgency.
+I think it's time for us, we have here a critical mass
+of interaction design talent and skill and guts to step forward and to create this insurgency.
+Instead of asking for permission, please, can we contribute our design?
+Instead, let's build this insurgency in partnership with the programming community and let's go
+to them and say we will give you what you want which is freedom to do high quality craftsman
+like engineering and we will work together and create great products.
+And this is something that they want too and they'll sense the value
+of bringing good products to the world and that's the deal we bring to them.
+We're the ones who can do this because business executives are continually retreating
+into their cost conserving industrial age thinking.
+They keep wanting to send stuff overseas and cut our cost down instead of understanding
+that it's taking our time and building quality is what creates truly great products.
+And when should we do this?
+We should do it now.
+There's no better time.
+Thank you very much.
+[ Applause ]
+[ Music ]

@@ -1,0 +1,151 @@
+So, the theme of a conference like this. Oh, by the way, for those of you looking over here, it's stretched weird. This one is not stretched weird.
+
+So, take your choice. If so, a theme of this conference has got to be that there was once a thing called agile. It may have been nebulously defined. It may not have had clear edges, but we knew what it was and we did it. And at some point in the last 10 years, something's been lost. There's a core that's gone missing, a foundation.
+
+The roots of it has somehow gone. And that I take it is part or a large part of the premise of this conference. And I agree with that premise. I think something has been lost.
+
+And I think in particular what has been lost is artisal retrofuturism crossed with team scale and team scale anarchoynicalism. Now,  surprisingly, not everyone immediately gets what when I talk about that.
+
+So, in the rest of this talk, I'm going to discuss some of the key aspects of artisal retrofuturism crosscale and narcoynicalism, which all begins with cheese.
+
+So I do not in fact like cheese and I don't really understand people who like cheese but there are many people in the world who like cheese and the cheese symbol here was inspired by an article I've read about a guy who makes artisal cheese from sheet milk.
+
+So there are people out there who do like cheese, who want good cheese, are willing to pay for the kind of cheese they want. And this gentleman in New Jersey makes that kind of cheese. And there is a spirit of artisanship that I think is essential to successful agile development. There is the notion that in fact it is a good thing to make cheese and the thing you're making cheese is a fascinating thing.
+
+I'm sure this guy in New Jersey could talk for hours and hours about the wonders of cheese and about the intricate processes by which you take milk and put bacteria in it and the bacteria ferments and blah.
+
+So I think that assignment of important meaning to the object that's being created is an essential part of agile. And an essential part of agile that has been lost because instead of boring people by talking about whatever it is we build our cheese, what we do is we bore them with talking. Oops, there's a bigger cheese. We bore them with talking about all the reasons why they or the environment outside us is not allowing us to make our cheat.
+
+And if only someone would swoop down from on high and build a barrier around us. If only our servant leader our is not here so I get to make fun of servant leadership. If only our servant leader the CEO would come and give us a barrier then everything would be fine.
+
+Now there are people executives who I personally would trust to come down and help me out in my quest to make cheese. And two of them one of them you heard from yesterday. One of them has the unfortunate job of coming after me after I make fun of executives.
+
+But the fact of the matter is that these people just really are rare. There are reasons why the executive, the people in the organization are not going to come and help us make our cheese because they don't care about cheese as much as we do.
+
+So we have to act as Alistister Samurai would have acted if the samurai had not had an executive that would fix the configuration management group or get the DB the database administrators to behave. My prediction is that this samurai would not go off to the nearest samurai bar and complain about the lack of executive support. This samurai would do whatever was necessary to do a good job. The samurai would not give up, would not admit defeat immediately, but would in fact do whatever he could to prevail. And that I think is a spirit that's been lost from agile because in the beginning agile was really an insurgent movement. It was something you did without permission and as such it didn't bother you that the executive wasn't helping you out.
+
+So an arroynicalism is the symbol I want to use to put some of that7:007 minutesspirit back in agile.
+
+Now, I'm a slightly nervous about talking about anarosynicalism in Utah because this gentleman, Joe Hill, came to Utah uh roughly 100 years ago to talk about anarosynicalism and ended up hanging from his neck until dead on some very dubious evidence that he had committed a murder.
+
+So there's a famous song about him. He came and the copper bosses had him free.
+
+So I hope that won'tChapter 2: Anarcho-Syndicalism happen to me. My I'm hedging my bets by saying that I'm not actually that interested in anarcoynicalism, which is a political economic movement that reached its peak in the United States around  and was actually pretty well crushed by the government by 1924. It's no longer a relevant movement because the economic issues that anarosynicalism was all about have been resolved in other ways. But anarchy syndicicalism is an anarchist movement. The idea of it as with any anarchist movement is that the government should go away. The anarco syndicus being a movement of primarily trade union workers also thought that corporations should go away and that factories and mines and such should be run by the trade unions themselves.
+
+So it's an interesting period in history but the actual political content of anarosynicalism is not why I picked it for part of this movement. It's because of the principles of anarchynicalism of which there were three. One is worker solidarity.Chapter 3: Principles (2) This we have in agile as well at least in XP there was a common phrase that was one team the team succeeds or fails together. There is no as Alistister said yesterday fingerpointing and saying that you know your half of the boat has a leak in it. It's one team. There's a second aspect which is worker self-management. What we call self-organizing teams.
+
+So the anarco syndicist differed from many trade unions in that they had no hierarchical structure to their trade union. They did not elect bosses or union representatives to do negotiating. Everything was to be decided by a flat hierarchy of workers.
+
+So those two things are present in agile, talked about in agile, honored in agile often in the breach rather than in the execution.
+
+But it's the third part that strikes me as most necessary.10:0010 MinutesThe anarco syndicus differed from other trade union movements in that those other trade union movements believe that a route to success, a route to a living wage, so on and so forth. Uh meant by electing representatives or bribing representatives or somehow getting representatives, passing legislation that would allow the right to strike or forbid the use of private armies to bash up unions, etc, etc. And the anarco syndicist disagreed with that. What they favored were direct action.
+
+So you strike whether or not it's legal. You sabotage machinery whether or not it's legal.
+
+So they don't believe in indirect action through legislation. They believed in direct action.
+
+Now this made them somewhat unpopular with the bosses which is why their membership plummeted from 1923 to 1924. Uh but I think the spirit of direct action is important. It's a spirit that is in contrast from hoping somebody above you will swoop down and help you. So I want to give an example of the three principles of anarco syndicism in action. Uh I believe I heard this story from Ken Schwaver. I'm not sure about that but it was a description that somebody gave me of the ideal scrum master.
+
+So here's a sea of cubicles. We all know or I know and I claim that the cubicle is the worst possible organization of people in space for information work. It's worse than an open workspace. It's worse than private offices. It's got all the disadvantages of every other possible way of organizing workers.
+
+So there was a team once who wanted an open workspace and they figured out how they wanted to work and they built pairing they decided pairing stations and so on and so forth and they proposed this and of course the furniture police turned them down as they always do. They said it is impossible because yada some rule somebody made some day.
+
+So this went on as it does often enough for eons until one weekend the scrum master who was actually male rather than female came in over the weekend disassembled all of the cubicles reassembled the open workspace as the team desired and then on Monday came in and said if the open workspace is put back you will have to fire me. Unspoken I suppose is that if they didn't fire him, he would keep coming back every weekend and disassembling the cubicles again.
+
+So uh Ken or whoever it was used this as an example of the ideal scrum master and you can see some principles of an arco syndicism. There was worker self-management. They decided uh what they wanted together rather than having somebody else tell them. There was direct action in the form of breaking the rules and doing what the furniture police said shouldn't be done. What was missing though was worker solidarity.
+
+And I only realized this when I was making this talk, which is why is the team letting the scrum master step out and say you will have to fire me?
+
+Why is the team not saying you will have to fire us? Because you know scrum masters are a dime a dozen or a dime per or one per $2,000 two-day course whereas  you know how many scrum masters a dime a dozen. Um whereas a whole team is much harder to replace. So that is an example of the kind of worker solidarity that I think we need. I think agile teams would have a lot more influence or power in the workplace if they actually hung together as teams rather than as individuals.
+
+Okay, so that's an arco syndicism. And now we come to the fluffy light-hearted partChapter 4: Retro-Futurism of the talk or mostly fluffy light-hearted and that's retrofuturism. So back in the early days of agile there were these little red dots that were agile teams, great agile teams that were really successful and produced the kind of evangelists uh that you for example see in front of you today. And these teams existed against a backdrop of floods. Nobody waved. You right.
+
+So this is hearable. This is hearable. Oh boy. I love you, Mike. So this was all against a backdrop of many, many dissatisfying projects. I can't do this.
+
+And our belief back then was that over time we would get many, many more of these supremely satisfying agile projects and progressively fewer and fewer of the less satisfying projects. And that in fact has not happened. The results have been disappointing. There are more supremely satisfying agile projects, but there are lots of projects that are agile but nah not that great.
+
+The contrast is in 2002 I visited Lisa Crispen's agile team in Denver and I talked to the business liaison the product owner and she said to me this is the best project I've ever worked on in my life. This is great. It's a ton of work but I am loving every minute of it.
+
+So that perked me up. Two years ago, I was working doing some consulting in a bank and I was talking to a programmer and he said, and I quote, "At least my job doesn't suck as much as it used to, and he's in these little yellow these in these little blank circles." And there are far too many blank circles and far too few red circles.
+
+Now, we are not the first people to be disappointed by what happened to our vision of the future. This is a view of a cityscape painted I believe around 1930 and it's a typical characteristic view of futuristic illustration from the era 30s through 50s. You've got these monumental cities with the domes, and you've got monumental cities with domes underwater, and you've got convenient and affordable personal transportation devices. And you've got convenient and affordable public transportation devices. And you've got suburbia in outer space where you will have mechanical maids which clean the floor at the push of a button, return to their niche, and ready themselves for the next job.
+
+And out of18:0018 minutesall of those things, all we've got is the mechanical maid. to the point that it's a trope in popular culture. You can buy t-shirts and books that say, "Where's my jetpack? I was promised a jetpack. I don't have one. Where's my flying car?
+
+All I get is a Roomba. I really wanted a flying car." Now, that is the same feeling of let down that I think many of us have when it comes to agile. We were promised great teams and instead we've got teams and projects that don't suck as much as they used to.
+
+So what's the reaction in popular culture from of this disappointment? What to do?
+
+Well, here is these is the 2008 and 2009 innovation issues of the New Yorker.
+
+So, I think it's interesting that for an illustration of innovation, they did not choose present- day innovation. They did not choose iPods, for example.
+
+Instead, they went back in time to use some of the images from the past to represent innovation. Images from the past that are were in fact innovation that never even happened.
+
+So, you've got the guy in the jetpack. You've got the human uh humanistic robot. This is a style of art, a style of illustration that's called retrofuturism. And retrofuturism has an appeal. And I think there are two relevant parts of the appeal, two parts of the appeal that are relevant to us. One is that the artist the artistic entities, the magazine covers and such that retrofuturism refers back to came from a time where possibility was seen as endless or as Freeman Dyson wrote in he wrote a book a collection of essays called infinite in all directions.
+
+That was a book primarily about science, and religion. And he was talking about how the world of science, you keep discovering things. No matter how small you get, no matter how large you get, no matter how you move in the direction of complexity, there's always something new to discover. And that's an appealing thing from the somewhat naive art of, say, the 30s. We don't have that feeling.
+
+And I think that key to the reason I picked retrofuturism as a as an idea, as a rallying cry, is the notion that I prefer infinite in all directions to limited in most directions. And there are some practical ways you can break through these limits. A lot of times these limits are due to, you know, individuals. And in that case, the anarco syndicicalism thing can happen. But in other cases, the problem it whoops.
+
+The question is how we're supposed to get from there to there. And one of the ways to get there is to ignore people like me because in around the year 2000, I had a titanic argument on the C2 wiki with mostly Ron Jeff about unit testing and what eventually came to be called test-driven design. And I had been teaching programmers to test since the early 90s. And that was the time of the last big let's import Japanese ideas, Japanese manufacturing ideas into software phase around 92 to95. And I had a lot of experience. And I told Jeff that based on my experience and my wisdom and my maturity and my understanding that what he was proposing was never going to work and he didn't pay any attention to me. And the people who did test-driven design, much to the annoyance of us in the testing community, didn't pay hardly any attention to anybody in the testing community.
+
+And I think in retrospect that was a good thing because what happened was I had all of these reasons why it didn't work. And I had the experience to tell me and perhaps the inclination to tell me that those reasons were essentially immutable, unchangeable. It's always going to be like that. These people approached it from a different point of view.
+
+They approached it instead of the view of what's the reality, what's the context, let's do the best we can within the context. Their point of view was what do we want to do?
+
+What would make our lives best as programmers?
+
+Now let's change reality and the context to fit that. And that sort of naive well we will go and ignore the obstacles and fix them as we get to them I think is an essential part of agile.
+
+So there's a sense of naive that is key to success at agile.Chapter 5: A Delight in the Mundane Okay. A second thing that I find appealing in retrofuturism is this sort of delight in the mundane. So this guy with the jetpack, if you notice down at the bottom, he's his wife is waving goodbye.
+
+So their imagination generally did not extend to changes in social arrangement so much as changes in technology.
+
+But this guy is probably flying off to his office job.
+
+So he's like the modern-day equivalent of the guys in Madmen, for example. That's what they were imagining. And over here on the New Yorker, there's an inside cover to that issue of the New Yorker in which we discover that what the robot is doing. He has constructed this robot not to be a Terminator style killer robot that makes for a good movie, but something that plays Jyn Rummy. He's made a friendly, companionable, ordinary robot, not an exciting, heroic robot. And I fe find that appealing because I am getting really sick and tired of this phrase, individuals and interactions over processes and tools. It once had a purpose.
+
+The purpose was for us in teams to say to management, you know, that process rob for example and that those tools requisite pro that you're having us use. I know you think you're helping, but you're not.
+
+So, let us figure it out, please. And now we're at the point where that's actually successful. We've been successful at that, but yet entrenched within the agile culture is now this feeling that it is not respectable to talk about processes and tools. Like that's why the Ruby guys are sitting way there in the back.
+
+They're not allowed up here in the front. o individuals and interactions over processes and tools in my experience is used as a weapon to shut up often used as a weapon to shut up the people who want to talk about processes at the team scale who want to talk about tools at the team scale and importantly want to talk about how tools and microprocesses affect individuals and interactions and I think that's unfortunate. in that because we are actually at this moment in a sort of golden age for software tools. We've got a ton of tools out there that are cheap and that we can mix and match to suit the preferences of our organization. And in fact, we've got a bunch of little tiny processes that a lot of people are doing a lot of interesting work.
+
+So something as27:0027 minutesperhaps simple as pair programming, people are figuring out lots of different ways to do that. And what I find interesting is that what these people are doing is they're figuring out how to arrange bodies in space.
+
+So promiscuous pairing is about how bodies move and when they move. Pair programming pingpong is how control shifts from place to place. Something I've been doing recently is a style of pairing where you do you're facing each other when you pair. And it's a very different experience than pairing side to side. It's much more fluid. It's much more conversational because you can see the person you're working with.
+
+You can catch their body language more interesting.
+
+So there's a there's so much stuff to do that for some reason people don't think is neat anymore. Some people do and there are still people with the stareyed naive gosh wow people. And I think that we should celebrate   You would not believe how long it took to make that. Now the question is where will you find these people?
+
+And kind of the sad thing is you won't so much find them at Ruby conferences except in the table there in the back. You find them at places like the Mountain West Ruby Conference.
+
+So I am sort of peripherilally involved in the Ruby world as well as the agile world. And what's interesting is that the Ruby community as a whole does a lot of agile in many cases completely unaware of the fact that there is this overarching framework called agile or deliberately separating themselves from the idea of an overarching framework called agile.
+
+So their the benefit of their experience is missing to people in the agile world. And I propose that by celebrating the gosh people which certainly describes Ruby people and bringing them back into the fold of agile we can amp up what we are able to accomplish.
+
+Okay. So moving forward what do we do now?
+
+So I've told you all and you all can repeat after me. UhChapter 6: What's Needed? artisal retrofuturism crossed with team scale and arco syndicicalism.
+
+But how much good does that do?
+
+Probably not a lot. A guy named Andrew Tunnenbal I heard him give a talk once and he said people don't need to be informed nearly as often as they need to be reminded.
+
+So we need reminders. We need something like big visible charts or as Alistister Coburn calls them information radiators. What we need are artisal retrofuturism crossed with team scale anarchco syndicism stickers. And my minions minions will be passing out artisal retrofuturism crossed with team scale anarchynicism stickers. Many of them complete with the URL for arxTA.Net which is a website which has a longer slightly more detailed essay of mine about anarcho syndicism or the whole thing or if you're a franophhone you can go to the French translation of the artisal retrofuturism cross with team skeleanarco syndicism whatever it is and with that I'm  So I have no time idea how much time I'm done. Explain team scale please.
+
+Question is can I explain team scale?
+
+The re the team scale is there to keep me from being hung. It's to say that what I'm interested about is the application of the principles of anarcho cynicalism to the team rather than I don't want to change society or any of that. That is why by the way if you look at the stickers you'll find that the colors are reversed from the true anarchco syndicist flag which has the red and the black in a different order. There was somebody in the back. There was not somebody in the back. Um you may just answer this question but anarcho syndicism was crushed  and if the principles inspiring anarchical inspire agile why hasn't agile been crushed at I think the reason repeat the question please given that anarosynicalism was crushed in the 20s and that I claim that anarosynicalism is part of agile.
+
+Why has not agile been crushed?
+
+Why haven't I been hung for example?
+
+I think agile in a lot of ways the agile manifesto in my opinion was a marketing document which boiled down to its essence says is a deal a contract offered from the team to the business that says if you let us alone we promise you a we will stop whining about changing requirements and B we will deliver you actual shippable software at frequent enough intervals that you do not have to trust us cuz you can see so I think as long the thing with the anarchco syndicus is they were not offering anything to the copper bosses except you know destruction whereas we we are offering things to the corporation who employ us and we are offering things to we offer that's the artisal part we're offering to make something valuable to actual human beings who want to purchase it in fact one of I had a whole series of slides that I threw away about the paradoxical fact that in my observation agile teams care more about delivering business value often than the business they're delivering it to. And so if anything, we're too virtuous. I'm too virtuous. Anyways, other Yes. Would you possibly guess why the Ruby people in your opinion have this gosh wow thing going on a lot more than many of the other groups?  I I suspect it's not so much because of Ruby because I was long ago involved in lisp and it had very much the same flavor to it.  I think part of it is that the personality of the developer of Ruby sort of infected the community early on and his personality I remember early on the Ruby mailing list people would report bugs and he would his replies would be, "Oh, I am so happy you're using my software. This is so great.
+
+Thank you for the bug report." And so he is himself an enthusiastic people and tended to draw to him enthusiastic people. And I think a lot of it was the accident of history. It's same as with the Snowbird workshop which I thought was going to be a complete disaster until two people rescued it at the very la close to the last minute. So a slight change in membership of that workshop and we maybe none of us would be here.
+
+So same thing with Ruby. Okay. Thank you. Sync to video time
