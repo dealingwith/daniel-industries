@@ -66,6 +66,7 @@ GEM
     logger (1.7.0)
     match_regex (0.1.0)
     mercenary (0.4.0)
+    ostruct (0.6.3)
     pathutil (0.16.2)
       forwardable-extended (~> 2.6)
     public_suffix (7.0.5)
@@ -98,6 +99,7 @@ DEPENDENCIES
   dotenv
   jekyll
   match_regex
+  ostruct
   rake
   stringex
   webrick (~> 1.7)

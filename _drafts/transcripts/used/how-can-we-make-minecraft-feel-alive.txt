@@ -1,0 +1,165 @@
+Minecraft is a game that feels very dead to me. I've been thinking about this a lot lately, why it feels that way. Back when I first played this game before villages were common and pillager outposts could be found everywhere, that sort of dead quality felt intentional. It felt like these ruins we stumbled across meant something, hinted at the post-apocalypse we built our castles in.
+
+The game has changed a lot since then, but despite the numerous structures, NPCs, and animals, it still feels dead, just in a different way, loud instead of quiet. I talked about this [music] in the past. I suggested the reason we cannot have living worlds is because to do so would conflict with Mojang's core design principles. No, the problem of Minecraft's dead worlds is not solely due to a design philosophy.
+
+I think instead it's because no one, no mod I've seen, no feature Mojang has ever implemented has tried to fix this problem outside of NPCs and structures. Today I want to talk about a new design principle we can use when making mods or data packs, a potential way to curb dead worlds without shoving as many dungeons as we can within 50 blocks of the player, a design that uses ecology and nature as its inspiration. And my test dummy, my Galatia, will be the Snowy Plains, Minecraft's most boring biome. I want to see what we can do with it.
+
+I want to take the Snowy Plains and turn it into the tundra it was always meant to be. I want to see if we can make this place feel alive [music] even in a climate so brutal. [music] I made a video a while ago reconsidering Minecraft's design philosophy to try and shift the paradigm to an ecology-based [music] design, one that pays attention to environmental actors and their roles, that imagines the open world as their stage. I've changed my mind since then, revised certain design decisions. I want to take it further [music] and I want to be more careful about what I advocate.
+
+So before I get into my proposed biomes, let's lay out our three core design principles. Sympathy, not as in kindness or emotional [music] intelligence, sympathy as in sympathetic similarity to each other. The mechanics of environmental actors in games should mirror their real life counterparts, not because we want to maintain realism. I don't care about realism. It's a video game, for God's sake.
+
+No, an understanding that organisms in real life are cool and we should look at these already existing cool features they have and use them as inspiration, as a base to build off of when incorporating them into our medium. Sympathy asks us, what does our environmental actor do in real life and is that reflected in the game space?
+
+If someone understands what an actor does in the game, will that knowledge be helpful for understanding what they do in reality? Feedback loops. Feedback loops are the mechanical engine behind all ecology. Some factor is modified, which modifies another factor, which modifies another.
+
+In real life, this cycle continues forever as long as energy remains in the system. This principle is the best way for us to mimic ecological interactions in games. To make something feel alive, it has to have a tangible effect on other things and those things must have some tangible effect on it. Feedback loops ask, can environmental actors tangibly affect their environment and will that effect force them to act differently? Stewardship. This used to be called conservation, but I've since changed my mind on this principle.
+
+I think conservation, while a good goal in real life, is a bit antithetical to specifically Minecraft's ethos. Minecraft is a game about shaping your environment. The core mechanic is built [music] around that idea, so I no longer think that conservation, that the idea that things should be left alone, fits this game. Or I might go as far to say any game.
+
+Games rely on interaction and player input. Conservation [music] isn't a good word for what we want to inspire here. I think a better word would be stewardship. The idea that players should help environmental actors and if they do so, be rewarded with some mechanical benefits.
+
+I want to focus less on punishing players who abuse to help and focus instead on incentivizing players to become more involved. Stewardship asks, is the player rewarded for observing, learning, and helping our environmental actors? These are our goals. We want to use these principles to guide us to an end, a living world, a breathing one that doesn't rely on cheap tricks like entities, villages, and structures.
+
+Those can be useful, no no doubt, but I think it's been used as a cop out by far too many people for far too long. Let's see what we can do with this new system. Tundras are vast and biting, winds so strong and so cold that it convert the heat out of your body in seconds. Hostile in that way, antithetical to life. And yet, it isn't.
+
+So much life thrives in a place like this, hugging the ground, grazing on it. In summer, it's beautiful. Autumn even more so, [music] an endless sea of orange, red, and yellow. I'm basing my game draft off of Nunavut in Northern Canada.
+
+The oldest rocks on Earth are exposed to the surface here, brought up from the depths, torn apart, resewn with granite, inlaid with gold and iron. It's beautiful. The geology of this place tells a story. I want to capture that. I want to capture what the tundra really is, how it is so much [music] more than a snowy plains.
+
+In real life, Nunavut has a couple of really interesting geologies. I mentioned the rocks brought up and torn apart. These are the extrusive rocks, in our case, the smooth basalt. Some of the most ancient rocks we still see today, they used to cover the entire surface, but newer intrusive rocks, shown as granite, formed beneath them, pushed up in and around them.
+
+There are a couple of different models used to explain this, but all that really matters is that over time, the basalt spread apart, curtained off into strips and patches. Today, they cover much less land than they used to. While the granite matrix dominates Nunavut today, I personally don't think that granite and [music] basalt look too nice together, at least in Minecraft.
+
+So I think instead, we should use Minecraft's version of a deep earth rock, [music] deep slate. In our new biome, there is no stone or soil layer. Deep slate makes its way from bedrock all the way up to the surface. [music] Smooth basalts will be our ancient rocks. These patches of basalts of extrusive rocks [music] in real life, they have a name, greenstone belts, due to their sometimes green hue. Greenstone belts aren't just neat. It turns out that these patches of extrusive rocks are actually very useful.
+
+Due to their old age and the magnitude of volcanic activity, greenstone belts tend to have high concentrations of metals. In Yana Vut, gold and iron are of the most impact. Out in [music] the northwest in Yana Vut, there's a greenstone belt, and here a large concentration of banded iron formations are found. Listen, we're not going to get into the stromatolite of it all, but as a nod to that geology, I propose adding a new iron ore, smooth basalt iron ore.
+
+I want to use the old unused iron ore texture from the caves and cliffs update. I thought it was really pretty, and since it's a new block, we don't have to hear people complain that the old iron ore is too nostalgic. Banded iron, just like in Yana Vut, this ore drops more iron than its deep slate and stone counterparts, and in between these dense iron ores, blocks of raw iron can be found as well. I think that sounds like a great reason on its own to visit this biome.
+
+Mesas have gold, [music] driftstone caves have copper, and now iron finally gets a home, spawning in the underground much more often than any other biome, and beneath each surface green stone belt, a small iron vein waits underneath. All right, we've had fun with rocks.
+
+Now I think it's time to move on to the surface. First of all, the biome sky should be light. It should feel cold here. I think as well that despite the fact that it cannot precipitate in this biome, snow particles should slowly drift down.
+
+Ice should be tinted white, the grass tinted too, struggling to live. Everything here should feel frigid and harsh.
+
+Now I know stark grass colors can be cool, but if we've learned one thing from the poplar drop, it's that there needs to be a transition from normal grass colors to a more wild grass color [music] because this this does feel quite strange. In the snowy taiga, trees grow tall and large. The grass, even if covered in snow, is still green.
+
+But as you approach the tundra, a new sub biome will place itself between the tundra [music] and the rest of the world. The lichen woodlands. Lichen woodlands in real life exist at the edge of the tree line. The trees here struggle to breathe, to find heat and water, [music] and as such, they become dwarfed.
+
+These are all regular pine and spruce trees. They simply cannot grow as tall as their [music] brothers in the south. And I think this would be a great excuse for more blocks, but not a new wood set. Lichen woodlands are the unique home of the dwarf log wall and dwarf log post.
+
+Both can be stripped and both when uncrafted grant spruce wood. They don't have a unique sapling.
+
+Instead, when growing a spruce tree in the tundra or in the lichen woodlands, it produces this variant of spruce. Another good reason to visit this place, not just to grab new saplings, the game asks you to engage with this new biome and think about its relationship with pre-existing species. You know, speaking of, I wonder. The poplar forests are a cold biome.
+
+A shrub unique to it grows red wherever it's planted. I wonder what would happen if a red shrub migrated to the tundra. Maybe it would survive, but not very optimally. Maybe due to new selective pressures, the red shrub would have to evolve to this new environment.
+
+Stunted red shrubs where the soil was too mineral poor, orange and yellow shrubs unique in color suited for specific environmental niche. Is the moss here, is it a result of the shrub's migration or did it live here long before any shrubs did?
+
+Maybe the shrubs could only plant their roots in the first place because something else came first. [music] Something that paved the way for their arrival. [music] I grew up in a desert. I know that they aren't as barren as they seem, and even though tundra's much harsher and colder than anything I knew growing up, I know that places like this are are really dead. In the Yanauts the last ice age, glacier shunted millions of tons of soil and debris from the north, shunted it down to where I grew up. We received the benefits of that soil, fertile land for grasses to thrive.
+
+After those glaciers melted, Yanabat was left with rock. Rock and massive mineral deposits resurfaced by geologic activity, and it was useless for the plants and animals. It was a desert.
+
+But remember, no place is ever truly dead. Ecologic succession began and sought to reclaim [music] the land destroyed by the glaciers to make it habitable again. And here we find the hero of our story, lichen. Lichen are a pioneer species. They are fascinating, a Frankenstein of fungus and bacteria, two different species who decided to team up.
+
+We're often told that nature is brutal, a fight to survive between every living thing, but so often we see different species work together. How do you think you got your mitochondria in the first place?
+
+You think you karyotes just pulled it out of thin air?
+
+That little guy, well, he used to be another little guy working with the larger cell, providing it with opportunities to break down more sugar to provide the whole system with more energy. He's basically gone now. Most of his DNA has been removed or integrated into the larger cell, but together they made something new. They made us. Lichen are the same story, two species that agreed to work with each other and now literally cannot survive without the other. They depend on each other.
+
+A fungus and a bacteria made something new, lichen. And their magic, they can survive where most species can't on bare stone. They survive and eat [music] light. In this process, they excrete waste products, products so volatile they eats away at the stone it grows on.
+
+And after years and years and years, colonies growing and dying, breaking down the substrate, they make a little tiny bit of soil, soil for other plants to come after, [music] larger and larger species breaking down the rock further until we get something new. A forest where there was once bare stone. Unfortunately for our hero, the tundra is simply too harsh to foster a forest, at least for now, anyways. And so although lichen is doing its job, paving the way for future species, they can't get too large so far north.
+
+So yes, it turns out red shrubs were the last to arrive. First lichen came, broke down the terrain, then the mosses, and then the shrubs. Lichen are magic. And in Minecraft, they do nothing.
+
+I've had fun with biome design. It looks cool, but none of these changes are going to make this place feel alive. It's time to use those principles to their full extent. Lichen will be useless no more.
+
+Glow lichen should mimic what lichens do in real life, pave [music] the way for new species, break down stone into soil and gravel. The first plant in Minecraft to do something other than grow. Glow lichen will have a new block state, sprouted [music] glow lichen. This type of glow lichen can only be found naturally in the tundra and lichen woodlands, and they have the ability over time to convert various stones, break them down into smaller pieces, break them down into soil, sand, and gravel. Renewable sand, finally. And I think it's far more interesting than a mob drop or a blasting recipe.
+
+A new mechanic you are encouraged to engage with and participate in making unique farms. They aren't hard to get. You can just bone meal normal glow lichen into this new state, allowing glow lichen to be bone mealed like dry grass.
+
+Now letting lichen change the block below them is cool, but I think we can do more to present this as a living species. We should do something Minecraft never lets us do. It should spread. On its own, without player input, it can reproduce.
+
+Sprouted glow lichen when exposed to sunlight and when on a compatible substrate can choose to break down the block it is on or reproduce. It can spread normal lichen with an eight blocks of itself. And if you choose to build with glow lichen and find it spreading to be annoying, like cave vines, they can be snipped to stop their block altering effects. The only major caveat to this growth is mud. bit more use, I think we need to remove glow ink sacs.
+
+Well, not not remove them entirely, but reskin them, call them something else. Phosphorus is now dropped by glow squids, performs the same functions as glow ink sacs, but can also be attained by smelting glow lichen. If you play casually, you know how hard it can be to get glow ink sacs. They are annoying to obtain, and usually I can only find them when I'm caving and see a group of glow squids coming to their unfortunate demise.
+
+This I think is a really good way to let that resource have wider availability and to present a vegetarian option for obtaining them. All right, I think this is interesting. We have a use for glow lichen other than decoration. They affect the world in a tangible way.
+
+They can modify their environment and over time will consume the resources it has. In this case, viable substrate. If players want to obtain the waste products lichen produces, they have to upkeep the local environment, replacing the used substrate with fresh, unweathered substrate. And finally, the mechanics of glow lichen mirror their real-life counterparts.
+
+Understanding in game that lichen break down materials like stone will be useful for someone learning about succession for the first time. It isn't perfect, but we have to remember we're making this for a game. It needs some way to justify its existence through in-game mechanics. All right, this is a good start, but I know what you're thinking.
+
+If we let a block like this spread, in no time the entire tundra will be covered in a mat of lichenous tissue. This means it's time to talk about predators. Glow lichen needs a predator, something to control their population, something that can inhibit their terrestrial motivations. Musk ox, I think, are the perfect choice.
+
+In Nunavut, a lot of species go around predating on lichens. The The notable of these, I think, are caribou and muskox. Caribou excited me, but I don't think I'm ready to put a surveyed into Minecraft. I want this to feel vanilla, and so I chose instead to opt for a new cousin of goats. when I made the muskox, I wanted him to look like another kind of cow. in real life look similar to bison, and because I wanted this video to feel vanilla, I thought retexturing a cow would be the best move.
+
+But someone mentioned in the comments on my post that instead of making muskox cows, we should embrace their caprine heritage.
+
+So instead, I changed the model to basically be a giant goat, true to life, and would stop players from being confused as to why this [music] cow-looking animal could not breed with other cows. And I think he's pretty cute. Not as cute as the original model, but hey, still adorable. Muskox predate on normal glow lichen, but only [music] if it's unsniffed, and they won't touch sprouted glow lichen.
+
+We want them to control glow lichen populations, [music] but we don't want to give them an opportunity to cause localized extinctions. Muskox, like chickens, [music] will drop items on the ground after feeding on lichen, but instead of eggs, they drop string. In real life, muskox hair has been used for a very long time. It was an important resource for the tool industry, [music] and because it is often shed, we can incorporate that idea into Minecraft.
+
+But unlike chickens, we want to encourage players to actually treat muskox well. Stewardship tells us that players should be rewarded for engaging with environmental actors on the species terms, not on the players.
+
+So muskox will produce exponentially more string if they are in an open space, they are nearby other muskox [music] but not near too many, they are exposed to sunlight, and they are in the tundra. This should incentivize even the most technical of players to design humane farms, a large pen with plenty of food, a pen that has enough space and isn't overcrowded, and a pen that lets muskox see the sky in their natural home. I think if players choose to overcrowd them to an absurd degree, they should produce no string at all. No one should be rewarded for that.
+
+They should instead be rewarded for thinking in a clever way, meeting the muskox they are and paying attention to their needs. They shouldn't be rewarded for exploiting them without giving them anything in return. That's boring. I also want to introduce some new mob behaviors with mooshrooms.
+
+If you've ever had a baby animal in your world, you'll notice they'll always path to the adults. This behavior is very strong. The pathing [music] checks happen often, and the baby mobs will sprint to their parents. I think we should implement something similar for all mooshrooms, baby or otherwise.
+
+A weak pathing mechanic that tells them to path to other nearby mooshrooms. The hope being that this alone can create a herding effect where instead of scattering in all directions, mooshrooms will create large herds. And of course, because mooshrooms predate on glow lichen, they will also [music] path most often near glow lichen colonies. Effectively creating a way of managing where mooshrooms live without even needing to create a pen in the first place.
+
+If I was working for Mojang, I would push this for every herding animal. Cows, sheep, pigs, and chickens. They all like living together, so why not let the game show it?
+
+And finally, most controversial of all for any Mojang developer, mooshrooms should be able to breed on their own if another mooshroom has been killed near them and there are no babies nearby. The next time they munch on some glow lichen, they can become in love. And unlike player-dictated breeding, the active phase for this is quite long. This gives mooshrooms a chance to recover their own populations if the damage is minimal.
+
+If the player chooses to hunt sustainably, the populations can keep up.
+
+But if they go on a rampage, then they won't be able to recover their populations to pre-slaughter levels. This also means we can introduce something else. Animal predation that isn't annoying. Wolves will hunt sheep population to extinction. Foxes will do the same. I hate it.
+
+There is no game rule for this. They will keep killing indiscriminately for the fun of it. This is not how predators behave. Nature forbids this from happening. Predators that hunt to extinction are doomed to go extinct themselves.
+
+There's heavy selection to prevent this from happening.
+
+So why does Minecraft predation not have a cooldown?
+
+We will let polar bears hunt and kill musk ox, but when [music] they do, they stop hunting. They stop. For at least like 40 minutes, two whole Minecraft days, they won't be hungry again. And mobs killed by predators won't drop their corpses.
+
+They may drop leather, that's fine, but the flesh won't be left on the ground. The polar bear will hunt the musk ox and eat the flesh it drops. This doesn't have to be literal. We don't need to see a polar bear holding beef in its mouth like we do with foxes, but it shouldn't drop.
+
+Plus, I think it would be really fun if predation targeted vulnerable individuals. Like in real life, polar bears should target baby musk ox before [music] they target adults.
+
+But musk ox aren't stupid. They know how to avoid predators. When a polar bear is nearby, they should run from them. I think it would be really cool to see herd pathing break at this point.
+
+Musk ox running in all directions to get [music] away, a chance for the polar bear to affect where musk ox will re herd and begin to feed after the attack. Zombies and skeletons used to run away from creepers when they were about to explode. [music] This feature was removed due to performance issues.
+
+But I think now with the crack team Mojang has, this could be optimized. And not just by, I don't know, disabling passive pathing at a set distance for the player altogether. Why why is that a good option?
+
+This herding system, the breaking from polar bears would add a level of dynamism to the tundra that no other biome has. Fluid herds. A herd that settles on the coast, you come back later and found that it split into two groups. One stayed near the coast and the other fled to the hill.
+
+And again, you come back and find they've re merged into this massive group. The lichen they once fed on by the coast has repopulated in that area. That's living. That's what Minecraft has been missing.
+
+Not structures, not new mobs with a fresh coat of paint, but real, interactive, dynamic populations, one that respond to the environment and change it, ones that ask you to do something about it. The muskox in your world, their populations have been dwindling ever since the glow lichen destroyed their nearby substrate. What do you do?
+
+Tend to the glow lichen, plant new colonies on fresh substrate, replace the substrate under pre-existing lichen, to grab some lichen and repopulate the muskox yourselves, or do you kill the few nearby polar bears to make sure the population doesn't decrease?
+
+For the first time, the world would be asking you to partake in it, not just colonize, but observe and listen, pay attention to the [music] populations you are disturbing. For the first time, it would be asking you to consider your actions. Or we can just add another empty biome, another dead structure, another village made for you to steal from and enslave. For so long, I've seen players complain about dead worlds, and so often I see them try to fix this with endless structure mods and new dimensions and villagers and it doesn't work though, does it? Be honest with me here. Be honest and look at the mod you have.
+
+Does it really make the world feel more alive or does it just fill it with noise? Structure mods aren't bad. I understand that they're fun. [music] I get it.
+
+But I also feel like so many of us are just using them to fix a problem we haven't been able to solve, the problem of dead worlds. I want us to try a new approach to this problem. I want us to all have a North Star to point to. Maybe an ecology-based design will fix this.
+
+Maybe it'll have the same problems that structure mods do.
+
+But I haven't seen this tried yet. I haven't seen a system like this tried. And I would love to try it myself, but I'm busy with matcha. I have other stuff I would rather be doing.
+
+I want to make diaries and stuff.
+
+But but listen, I won't leave you empty-handed. If you want to take a crack at this, all of the textures and models I used in this video, it's all on Planet Minecraft under the same license as matcha. Take the textures and models, go do something cool with it. If you suck at art, now you have no excuse.
+
+I made the art for you. Go make something great with it. I want you to make something great. Not a toaster. Don't send me your garbage AI mod in my email.
+
+I want to see your soul in this thing. Just like I put my soul into this video, show me your heart, show me your passion, and make something that's going to blow everyone away. Show them there might be a better way to make living worlds. And do something great. >> [music] [music] [music]

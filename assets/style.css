@@ -294,8 +294,11 @@ blockquote blockquote {
 
 .backlinks,
 .main-content aside,
-details {
+details:not([open]) {
   background: var(--diagonal-stripe);
+}
+.backlinks,
+.main-content aside {
   border: 1px dotted var(--grey);
   border-radius: 5px;
   margin-bottom: 1rem;
@@ -689,13 +692,14 @@ img.float-right {
 }
 
 details {
+  border: 1px dotted var(--grey);
   border-radius: 10px;
   margin-bottom: 1rem;
   padding: 1rem 1rem 0;
 }
 details > summary {
   list-style: none;
-  text-decoration: underline;
+  /*text-decoration: underline;*/
   color: var(--color1);
 }
 details > summary::-webkit-details-marker {
@@ -708,14 +712,14 @@ summary {
   outline: none;
 }
 summary::before {
-  content: " + ";
+  content: "↝ ";
 }
 details[open] > summary::before {
-  content: " - ";
+  content: "↜ ";
 }
-details[open] > summary {
+/*details[open] > summary {
   text-decoration: none;
-}
+}*/
 
 /* for archive and cat index */
 .year_box {
